@@ -7,7 +7,7 @@ choice /C YN
 if errorlevel 2 exit /b
 if not exist "%dest%" mkdir "%dest%" || goto failed
 copy /y "%~dp0index.html" "%dest%\index.html" >nul || goto failed
-for %%F in (fflate.js LICENSE-fflate LICENSE) do copy /y "%~dp0%%F" "%dest%\%%F" >nul || goto failed
+for %%F in (classic.html fflate.js LICENSE-fflate LICENSE) do copy /y "%~dp0%%F" "%dest%\%%F" >nul || goto failed
 copy /y "%~dp0TabGlyph.cmd" "%menu%\TabGlyph.cmd" >nul || goto failed
 start "" "%dest%\index.html"
 exit /b
