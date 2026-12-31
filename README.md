@@ -1,8 +1,8 @@
-# TabGlyph
+# Minecraft Text Generator · TabGlyph
 
 Make a pixel title for a Minecraft Java server header. Type a name, pick a gradient and export a transparent PNG or a bitmap font asset.
 
-**[Download ZIP](https://github.com/vbqu/TabGlyph/archive/refs/heads/main.zip)** · [Example PNG](DiamondFFA.png) · by [vbqu](https://github.com/vbqu)
+**[Download ZIP](https://github.com/vbqu/minecraft-text-generator/archive/refs/heads/main.zip)** · [Example PNG](DiamondFFA.png) · by [vbqu](https://github.com/vbqu)
 
 ![DiamondFFA in a custom blue pixel alphabet](DiamondFFA.png)
 
